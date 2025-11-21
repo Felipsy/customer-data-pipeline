@@ -1,0 +1,7 @@
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\config\KafkaProducerConfig.java
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\CustomerApiApplication.java
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\dto\AddressDTO.java
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\dto\CustomerDTO.java
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\kafka\KafkaPublisherService.java
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\snowflake\SnowflakeRepository.java
+D:\customer-data-pipeline\customer-api\src\main\java\com\example\customerapi\web\CustomerController.java

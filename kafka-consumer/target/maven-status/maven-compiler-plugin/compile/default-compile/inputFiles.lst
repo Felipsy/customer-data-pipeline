@@ -1,0 +1,6 @@
+D:\customer-data-pipeline\kafka-consumer\src\main\java\com\example\kafkaconsumer\config\KafkaConsumerConfig.java
+D:\customer-data-pipeline\kafka-consumer\src\main\java\com\example\kafkaconsumer\KafkaConsumerApplication.java
+D:\customer-data-pipeline\kafka-consumer\src\main\java\com\example\kafkaconsumer\kafka\KafkaConsumerService.java
+D:\customer-data-pipeline\kafka-consumer\src\main\java\com\example\kafkaconsumer\mongo\MongoCustomer.java
+D:\customer-data-pipeline\kafka-consumer\src\main\java\com\example\kafkaconsumer\mongo\MongoCustomerRepository.java
+D:\customer-data-pipeline\kafka-consumer\src\main\java\com\example\kafkaconsumer\web\MongoCustomerController.java

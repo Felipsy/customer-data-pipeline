@@ -1,0 +1,6 @@
+com\example\kafkaconsumer\KafkaConsumerApplication.class
+com\example\kafkaconsumer\mongo\MongoCustomer.class
+com\example\kafkaconsumer\web\MongoCustomerController.class
+com\example\kafkaconsumer\config\KafkaConsumerConfig.class
+com\example\kafkaconsumer\kafka\KafkaConsumerService.class
+com\example\kafkaconsumer\mongo\MongoCustomerRepository.class

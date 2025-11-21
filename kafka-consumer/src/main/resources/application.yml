@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: kafka-consumer
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP:localhost:9092}
+    consumer:
+      group-id: customer-consumer-group
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/customerdb}
+
+app:
+  kafka:
+    topic: customer-topic

@@ -1,0 +1,7 @@
+com\example\customerapi\dto\AddressDTO.class
+com\example\customerapi\snowflake\SnowflakeRepository.class
+com\example\customerapi\web\CustomerController.class
+com\example\customerapi\config\KafkaProducerConfig.class
+com\example\customerapi\CustomerApiApplication.class
+com\example\customerapi\kafka\KafkaPublisherService.class
+com\example\customerapi\dto\CustomerDTO.class

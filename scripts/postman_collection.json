@@ -1,0 +1,75 @@
+{
+  "info": {
+    "name": "customer-data-pipeline",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List customers (Snowflake)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/customers?page=1&size=20",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "customers"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "size",
+              "value": "20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Fetch & publish customer",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/customers/fetch/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "customers",
+            "fetch",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List customers from MongoDB",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8081/api/customers/mongo",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "customers",
+            "mongo"
+          ]
+        }
+      }
+    }
+  ]
+}
